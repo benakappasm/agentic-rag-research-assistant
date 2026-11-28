@@ -1,2 +1,12 @@
-# agentic-rag-research-assistant
-Building an Agentic RAG research assistant replaces the static single-pass retrieve-then-generate pipeline with a stateful decision loop that routes queries, grades retrieved evidence, reformulates weak searches, and verifies citations before answering.
+# Project 3: Agentic RAG Research Assistant
+
+Compares **Basic RAG** (single vector retrieval) with **Agentic RAG** (LangGraph query rewriting, relevance grading, corrective retry loop, and groundedness verification) on 10 open-access arXiv papers covering Federated Learning for Medical Imaging.
+
+## Quick Start
+```bash
+pip install -r requirements.txt
+export GOOGLE_API_KEY="your-gemini-api-key"
+python download_papers.py
+python ingest.py
+python evaluate.py
+```
